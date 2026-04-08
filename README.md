@@ -1,6 +1,8 @@
 # Fundamentals of Web Design - Assignment 4
 
 Student Name: Aditya Kumar Yadav
+Course: Dual Degree Btech+Mtech Cse
+Section:-E
 
 ## Q1 - Digit Gatekeeper
 Approach:
